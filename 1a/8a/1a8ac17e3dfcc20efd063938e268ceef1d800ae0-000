@@ -1,0 +1,45 @@
+﻿5896> 2025-12-20 17:27:03> Program: Starting Squirrel Updater: --install .
+5896> 2025-12-20 17:27:03> Program: Starting install, writing to C:\ProgramData\Baradat Laurence\SquirrelTemp
+5896> 2025-12-20 17:27:03> Program: About to install to: C:\ProgramData\Baradat Laurence\Discord
+5896> 2025-12-20 17:27:03> SingleGlobalInstance: Grabbing lockfile with timeout of 00:00:10
+5896> 2025-12-20 17:27:03> CheckForUpdateImpl: Reading RELEASES file from C:\ProgramData\Baradat Laurence\SquirrelTemp
+5896> 2025-12-20 17:27:03> CheckForUpdateImpl: Remote version 1.0.9219 differs from local 
+5896> 2025-12-20 17:27:03> CheckForUpdateImpl: First run or local directory is corrupt, starting from scratch
+5896> 2025-12-20 17:27:04> ApplyReleasesImpl: Writing files to app directory: C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\chrome_100_percent.pak to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\chrome_100_percent.pak
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\chrome_200_percent.pak to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\chrome_200_percent.pak
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\app.ico to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\app.ico
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\d3dcompiler_47.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\d3dcompiler_47.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\Discord.exe to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\Discord.exe.sig to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe.sig
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\discord_wer.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\discord_wer.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\ffmpeg.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\ffmpeg.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\icudtl.dat to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\icudtl.dat
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\installer.db to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\installer.db
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\libEGL.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\libEGL.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\libGLESv2.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\libGLESv2.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\resources.pak to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\resources.pak
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\updater.node to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\updater.node
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\vk_swiftshader.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\vk_swiftshader.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\vulkan-1.dll to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\vulkan-1.dll
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\snapshot_blob.bin to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\snapshot_blob.bin
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\v8_context_snapshot.bin to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\v8_context_snapshot.bin
+5896> 2025-12-20 17:27:07> ApplyReleasesImpl: Moving file C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\lib\net45\vk_swiftshader_icd.json to C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\vk_swiftshader_icd.json
+5896> 2025-12-20 17:27:16> ApplyReleasesImpl: Squirrel Enabled Apps: [C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe]
+5896> 2025-12-20 17:27:17> Utility: Process Started: C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe --squirrel-install 1.0.9219, pid 6536
+5896> 2025-12-20 17:27:18> Utility: Received exitcode 0 from process C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe
+5896> 2025-12-20 17:27:18> ApplyReleasesImpl: ran C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe, pid 5804
+5896> 2025-12-20 17:27:18> ApplyReleasesImpl: Starting fixPinnedExecutables
+5896> 2025-12-20 17:27:18> ApplyReleasesImpl: fixPinnedExecutables: newCurrentFolder: app-1.0.9219
+5896> 2025-12-20 17:27:19> ApplyReleasesImpl: fixPinnedExecutables: enumerating path C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu failed: System.UnauthorizedAccessException: L'accès au chemin d'accès 'C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu\Programmes' est refusé.
+   à System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   à System.IO.FileSystemEnumerableIterator`1.AddSearchableDirsToStack(SearchData localSearchData)
+   à System.IO.FileSystemEnumerableIterator`1.MoveNext()
+   à System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   à System.IO.DirectoryInfo.InternalGetFiles(String searchPattern, SearchOption searchOption)
+   à System.IO.DirectoryInfo.GetFiles(String searchPattern, SearchOption searchOption)
+   à Squirrel.UpdateManager.ApplyReleasesImpl.fixPinnedExecutables(SemanticVersion newCurrentVersion)
+5896> 2025-12-20 17:27:19> ApplyReleasesImpl: Updating shortcut C:\Users\Baradat Laurence\Desktop\Discord.lnk
+5896> 2025-12-20 17:27:19> ApplyReleasesImpl: Fixing up tray icons
+5896> 2025-12-20 17:27:19> ApplyReleasesImpl: cleanDeadVersions: for version 1.0.9219
+5896> 2025-12-20 17:27:19> ApplyReleasesImpl: cleanDeadVersions: exclude current version folder app-1.0.9219

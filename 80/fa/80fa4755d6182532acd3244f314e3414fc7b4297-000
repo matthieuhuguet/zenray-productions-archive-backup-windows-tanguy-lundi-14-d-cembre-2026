@@ -1,0 +1,11 @@
+[General]
+Flags=PerMachine|ShowConfigOptionsButton
+AppDir=E:\
+ApplicationName=HidHide
+CompanyName=Nefarius Software Solutions e.U.
+ApplicationVersion=1.2.98
+DefaultCommandLine=/checknow
+CheckFrequency=2
+DownloadsFolder=C:\ProgramData\Nefarius Software Solutions e.U.\HidHide\updates\
+ID={8822CC70-E2A5-4CB7-8F14-E27101150A1D}
+URL=https://updates.vigem.org/api/github/ViGEm/HidHide/updates

@@ -1,0 +1,78 @@
+﻿2026-12-14 00:39:25, Info                         Starting enumeration of PnP devices.
+2026-12-14 00:39:25, Info                         UI Language = f
+2026-12-14 00:39:26, Info                         Finished enumeration of PnP devices.
+2026-12-14 00:39:26, Error                         GetCurrentOsGuid failed. error = 0x2[gle=0x00000012]
+2026-12-14 00:39:26, Error                        IsSourceDriveOnVHD() failed. error = 0x00000002[gle=0x00000012]
+2026-12-14 00:39:26, Info                         Utils::ArcPathToNtPath(M) failed. error = 0x0
+2026-12-14 00:39:26, Info                         Utils::ArcPathToNtPath(M) failed. error = 0x0
+2026-12-14 00:39:26, Error                         GetCurrentOsGuid failed. error = 0x2[gle=0x000000ea]
+2026-12-14 00:39:26, Error                        IsSourceDriveOnVHD() failed. error = 0x00000002[gle=0x000000ea]
+2026-12-14 00:39:26, Info                         Utils::ArcPathToNtPath(M) failed. error = 0x0
+2026-12-14 00:39:26, Info                         Utils::ArcPathToNtPath(M) failed. error = 0x0
+2026-12-14 00:39:26, Info                         ServerBehavior file does not exist.
+2026-12-14 00:39:26, Info                         Invalid launch type for OEM-Front-End, 0x1
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Enter WinReGetConfig
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Parameters: configWinDir: NULL
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winreGetRecoveryFilePath failed to read target OS reg value (0x2) in file base\diagnosis\srt\reagent2\reinfo\shared.cpp line 488
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] WinReGetConfigInternal failed to get config file path (0x2) in file base\diagnosis\srt\reagent2\reinfo\shared.cpp line 150
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winre get config failed with error code 0x2
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Exit WinReGetConfig return value: 0, last error: 0x2
+2026-12-14 00:39:26, Error                        Failed to get WinRE configuration, skipping custom boot app, 0x2[gle=0x00000002]
+2026-12-14 00:39:26, Error                        No associated OS.
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Enter WinReCreateLogInstanceEx
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winreGetRecoveryFilePath failed to read target OS reg value (0x2) in file base\diagnosis\srt\reagent2\reinfo\shared.cpp line 488
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winreCreateReloadFile failed to get config file path (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 292
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] WinReCreateLogInstanceEx failed to create reload file (0x2) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 473
+2026-12-14 00:39:26, Error                        [RecEnv.exe] WinReCreateLogInstanceEx failed: 0x2
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Exit WinReCreateLogInstanceEx returns error code 0x2
+2026-12-14 00:39:26, Warning                      Failed to create a log instance. error = 0x2
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Enter WinReGetConfig
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Parameters: configWinDir: NULL
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winreGetRecoveryFilePath failed to read target OS reg value (0x2) in file base\diagnosis\srt\reagent2\reinfo\shared.cpp line 488
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] WinReGetConfigInternal failed to get config file path (0x2) in file base\diagnosis\srt\reagent2\reinfo\shared.cpp line 150
+2026-12-14 00:39:26, Warning                      [RecEnv.exe] winre get config failed with error code 0x2
+2026-12-14 00:39:26, Info                         [RecEnv.exe] Exit WinReGetConfig return value: 0, last error: 0x2
+2026-12-14 00:39:26, Error                        Failed to get WinRE configuration, 0x00000002[gle=0x00000002]
+2026-12-14 00:39:26, Error                        Invalid path specified[gle=0x00000002]
+2026-12-14 00:39:26, Warning                      Failed to read Target OS value. Error: 0x00000002
+2026-12-14 00:39:26, Info                         Entering RjvBareMetalResetAvailable
+2026-12-14 00:39:26, Info                         Entering RjvPIsMediaBoot
+2026-12-14 00:39:26, Info                         WinRE registry value set to Media boot
+2026-12-14 00:39:26, Warning                      Utils::GetRecoveryEnvironmentValue() failed. error = 0X2
+2026-12-14 00:39:26, Info                         RjvPIsMediaBoot returning FALSE
+2026-12-14 00:39:26, Info                         RjvBareMetalResetAvailable returning FALSE
+
+2026-12-14 00:40:07, Warning                      Failed to read Target OS value. Error: 0x00000002
+2026-12-14 00:40:09, Error                        Failed to check OS architecture. 0x00000490[gle=0x00000002]
+2026-12-14 00:40:09, Info                         [RecEnv.exe] Enter WinReIsWimBootEnabled
+2026-12-14 00:40:09, Info                         [RecEnv.exe] Parameters: pszWinDir: C:\WINDOWS
+2026-12-14 00:40:09, Info                         [RecEnv.exe] RegLoadKey $OFFLINE$SYSTEM failed. Error: 0x3.
+2026-12-14 00:40:09, Info                         [RecEnv.exe] Exit WinReIsWimBootEnabled returns 0 with last error: 0x0
+2026-12-14 00:40:09, Info                         [RecEnv.exe] Enter WinReRestoreLogFiles
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] read xml file (C:\WINDOWS\system32\Recovery\ReAgent.xml) failed: 0x3
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] ReAgentXMLParser::ParseConfigFile failed to read config xml file (0x3) in file base\diagnosis\srt\reagent2\reinfo\parser_2.0.cpp line 784
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] ReAgentXMLParser::ParseConfigFile (xml file: C:\WINDOWS\system32\Recovery\ReAgent.xml) returning 0x3
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] ReAgentConfig::ParseConfigFile  returned with 0x3 
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] ReAgentConfig::Init failed to init reagent xml parser (0x3) in file base\diagnosis\srt\reagent2\reinfo\parser_2.0.cpp line 1921
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] WinReGetLogDirPathInternal failed to init agent config (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 141
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] winreCopyLogFilesInternal failed to get log directory path (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 747
+2026-12-14 00:40:09, Warning                      [RecEnv.exe] WinReRestoreLogFiles failed to copy log files (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 880
+2026-12-14 00:40:09, Info                         [RecEnv.exe] Exit WinReRestoreLogFiles returns 0 with last error: 0x3
+2026-12-14 00:40:10, Info                         Entering RjvBareMetalResetAvailable
+2026-12-14 00:40:10, Info                         Entering RjvPIsMediaBoot
+2026-12-14 00:40:10, Info                         WinRE registry value set to Media boot
+2026-12-14 00:40:10, Warning                      Utils::GetRecoveryEnvironmentValue() failed. error = 0X2
+2026-12-14 00:40:10, Info                         RjvPIsMediaBoot returning FALSE
+2026-12-14 00:40:10, Info                         RjvBareMetalResetAvailable returning FALSE
+
+2026-12-14 00:40:17, Info                         [RecEnv.exe] Enter WinReRestoreLogFiles
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] read xml file (C:\WINDOWS\system32\Recovery\ReAgent.xml) failed: 0x3
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] ReAgentXMLParser::ParseConfigFile failed to read config xml file (0x3) in file base\diagnosis\srt\reagent2\reinfo\parser_2.0.cpp line 784
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] ReAgentXMLParser::ParseConfigFile (xml file: C:\WINDOWS\system32\Recovery\ReAgent.xml) returning 0x3
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] ReAgentConfig::ParseConfigFile  returned with 0x3 
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] ReAgentConfig::Init failed to init reagent xml parser (0x3) in file base\diagnosis\srt\reagent2\reinfo\parser_2.0.cpp line 1921
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] WinReGetLogDirPathInternal failed to init agent config (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 141
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] winreCopyLogFilesInternal failed to get log directory path (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 747
+2026-12-14 00:40:17, Warning                      [RecEnv.exe] WinReRestoreLogFiles failed to copy log files (0x3) in file base\diagnosis\srt\reagent2\reagent\logfile.cpp line 880
+2026-12-14 00:40:17, Info                         [RecEnv.exe] Exit WinReRestoreLogFiles returns 0 with last error: 0x3
+2026-12-14 00:40:17, Info                         Copying logs from [X:\windows\Logs\RecEnv] to [C:\WINDOWS\Logs\RecEnv_Ramdisk]

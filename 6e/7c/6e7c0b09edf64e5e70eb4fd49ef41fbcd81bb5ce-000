@@ -1,0 +1,10 @@
+﻿2026-12-14 00:39:26, Error                         GetCurrentOsGuid failed. error = 0x2[gle=0x00000012]
+2026-12-14 00:39:26, Error                        IsSourceDriveOnVHD() failed. error = 0x00000002[gle=0x00000012]
+2026-12-14 00:39:26, Error                         GetCurrentOsGuid failed. error = 0x2[gle=0x000000ea]
+2026-12-14 00:39:26, Error                        IsSourceDriveOnVHD() failed. error = 0x00000002[gle=0x000000ea]
+2026-12-14 00:39:26, Error                        Failed to get WinRE configuration, skipping custom boot app, 0x2[gle=0x00000002]
+2026-12-14 00:39:26, Error                        No associated OS.
+2026-12-14 00:39:26, Error                        [RecEnv.exe] WinReCreateLogInstanceEx failed: 0x2
+2026-12-14 00:39:26, Error                        Failed to get WinRE configuration, 0x00000002[gle=0x00000002]
+2026-12-14 00:39:26, Error                        Invalid path specified[gle=0x00000002]
+2026-12-14 00:40:09, Error                        Failed to check OS architecture. 0x00000490[gle=0x00000002]
