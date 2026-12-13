@@ -1,0 +1,18 @@
+﻿2026-01-06 14:55:48, Error                        0x80070003 in OfflineHive::Initialize (base\reset\util\src\regoffline.cpp:275): Failed to load [E:\Windows\System32\config\SOFTWARE]
+2026-01-06 14:55:48, Error                        0x80070003 in PbrOpenOfflineHive (base\reset\util\src\regoffline.cpp:619): Failed to load offline hive
+2026-01-06 14:55:48, Error                        0x80070003 in PushButtonReset::RegHive::OpenSystemHive (base\reset\util\src\registry.cpp:115): Failed to load offline hive
+2026-01-06 14:55:48, Error                        0x80070003 in PbrDebugEnabled (base\reset\engine\exec\src\debug.cpp:63): Failed to open software hive
+2026-01-06 14:55:53, Error                        0x80070003 in OfflineHive::Initialize (base\reset\util\src\regoffline.cpp:275): Failed to load [E:\Windows\System32\config\SOFTWARE]
+2026-01-06 14:55:53, Error                        0x80070003 in PbrOpenOfflineHive (base\reset\util\src\regoffline.cpp:619): Failed to load offline hive
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::RegHive::OpenSystemHive (base\reset\util\src\registry.cpp:115): Failed to load offline hive
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::TelemetrySession::ReadTestID (base\reset\engine\telemetry\src\telemetrysession.cpp:600): Failed to open SOFTWARE hive
+2026-01-06 14:55:53, Error                        0x80070003 in OfflineHive::Initialize (base\reset\util\src\regoffline.cpp:275): Failed to load [E:\Windows\System32\config\SOFTWARE]
+2026-01-06 14:55:53, Error                        0x80070003 in PbrOpenOfflineHive (base\reset\util\src\regoffline.cpp:619): Failed to load offline hive
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::RegHive::OpenSystemHive (base\reset\util\src\registry.cpp:115): Failed to load offline hive
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::SystemSenseContext::Create (base\reset\engine\scenario\src\systemsense.cpp:156): Failed to load SOFTWARE hive from [E:\Windows]
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::SystemInfo::Sense (base\reset\engine\scenario\src\systeminfo.cpp:205): Failed to construct system sense context for [E:\]
+2026-01-06 14:55:53, Error                        0x80070003 in PushButtonReset::Session::SenseSystemInfo (base\reset\engine\session\src\session.cpp:715): Failed to sense system information
+2026-01-06 14:55:53, Error                        0x80070003 in ResetDisabledByPolicy (base\reset\engine\dll\clientapi.cpp:1052): ResetDisabledByPolicy: Failed to get the systeminfo of volume E:
+2026-01-06 14:55:56, Error                        0x80004005 in srRefreshMain (base\reliability\recovery\sysreset\sysreset.cpp:1309): [gle=0x0000007a]
+2026-01-06 14:55:56, Error                        wWinMain: srRefreshMain failed: 0x80004005
+2026-01-06 14:55:56, Error                        CopyFile(X:\SysResetTrace-Tel-Merge.etl, E:\PROGRAMDATA\Microsoft\Diagnosis\ETLLogs\SysResetTrace-Tel-Merge.etl) failed. Error: 0x00000003

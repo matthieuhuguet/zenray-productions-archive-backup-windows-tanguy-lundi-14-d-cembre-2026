@@ -1,0 +1,108 @@
+﻿2332> 2025-12-20 17:27:18> Program: Starting Squirrel Updater: --createShortcut Discord.exe --setupIcon C:\ProgramData\Baradat Laurence\Discord\app.ico
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: About to create shortcuts for Discord.exe, rootAppDir C:\ProgramData\Baradat Laurence\Discord
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: Creating shortcut for Discord.exe => C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Discord Inc.\Discord.lnk
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: About to save shortcut: C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Discord Inc.\Discord.lnk (target C:\ProgramData\Baradat Laurence\Discord\Update.exe, workingDir C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219, args --processStart Discord.exe)
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: Creating shortcut for Discord.exe => C:\Users\Baradat Laurence\Desktop\Discord.lnk
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: About to save shortcut: C:\Users\Baradat Laurence\Desktop\Discord.lnk (target C:\ProgramData\Baradat Laurence\Discord\Update.exe, workingDir C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219, args --processStart Discord.exe)
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: fixPinnedExecutables: newCurrentFolder: app-1.0.9219
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: fixPinnedExecutables: enumerating path C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu failed: System.UnauthorizedAccessException: L'accès au chemin d'accès 'C:\Users\Baradat Laurence\AppData\Roaming\Microsoft\Windows\Start Menu\Programmes' est refusé.
+   à System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   à System.IO.FileSystemEnumerableIterator`1.AddSearchableDirsToStack(SearchData localSearchData)
+   à System.IO.FileSystemEnumerableIterator`1.MoveNext()
+   à System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   à System.IO.DirectoryInfo.InternalGetFiles(String searchPattern, SearchOption searchOption)
+   à System.IO.DirectoryInfo.GetFiles(String searchPattern, SearchOption searchOption)
+   à Squirrel.UpdateManager.ApplyReleasesImpl.fixPinnedExecutables(SemanticVersion newCurrentVersion)
+2332> 2025-12-20 17:27:18> ApplyReleasesImpl: Updating shortcut C:\Users\Baradat Laurence\Desktop\Discord.lnk
+652> 2026-01-03 17:16:11> Program: Starting Squirrel Updater: --processStart Discord.exe
+652> 2026-01-03 17:16:11> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+7740> 2026-01-04 11:32:30> Program: Starting Squirrel Updater: --processStart Discord.exe
+7740> 2026-01-04 11:32:30> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+17356> 2026-01-04 17:21:02> Program: Starting Squirrel Updater: --processStart Discord.exe
+17356> 2026-01-04 17:21:02> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+16344> 2026-01-05 14:49:49> Program: Starting Squirrel Updater: --processStart Discord.exe
+16344> 2026-01-05 14:49:49> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+8136> 2026-01-06 15:28:06> Program: Starting Squirrel Updater: --processStart Discord.exe
+8136> 2026-01-06 15:28:06> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+18076> 2026-01-07 11:21:12> Program: Starting Squirrel Updater: --processStart Discord.exe
+18076> 2026-01-07 11:21:12> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+14500> 2026-01-07 19:25:04> Program: Starting Squirrel Updater: --processStart Discord.exe
+14500> 2026-01-07 19:25:04> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+17044> 2026-01-08 19:03:19> Program: Starting Squirrel Updater: --processStart Discord.exe
+17044> 2026-01-08 19:03:19> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+22488> 2026-01-08 21:18:37> Program: Starting Squirrel Updater: --processStart Discord.exe
+22488> 2026-01-08 21:18:37> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+18740> 2026-01-10 12:55:59> Program: Starting Squirrel Updater: --processStart Discord.exe
+18740> 2026-01-10 12:55:59> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+17896> 2026-01-11 11:45:19> Program: Starting Squirrel Updater: --processStart Discord.exe
+17896> 2026-01-11 11:45:19> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+7560> 2026-01-11 12:08:21> Program: Starting Squirrel Updater: --processStart Discord.exe
+7560> 2026-01-11 12:08:21> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+16740> 2026-01-14 11:47:15> Program: Starting Squirrel Updater: --processStart Discord.exe
+16740> 2026-01-14 11:47:15> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+18808> 2026-01-15 16:22:22> Program: Starting Squirrel Updater: --processStart Discord.exe
+18808> 2026-01-15 16:22:23> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9219\Discord.exe': 
+23384> 2026-01-16 00:02:01> Program: Starting Squirrel Updater: --processStart Discord.exe
+23384> 2026-01-16 00:02:01> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+7200> 2026-01-17 16:27:22> Program: Starting Squirrel Updater: --processStart Discord.exe
+7200> 2026-01-17 16:27:22> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+14468> 2026-01-18 19:31:43> Program: Starting Squirrel Updater: --processStart Discord.exe
+14468> 2026-01-18 19:31:44> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+2716> 2026-01-20 23:54:44> Program: Starting Squirrel Updater: --processStart Discord.exe
+2716> 2026-01-20 23:54:44> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+24972> 2026-01-21 00:57:19> Program: Starting Squirrel Updater: --processStart Discord.exe
+24972> 2026-01-21 00:57:19> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+23020> 2026-01-21 18:15:10> Program: Starting Squirrel Updater: --processStart Discord.exe
+23020> 2026-01-21 18:15:10> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+3352> 2026-01-21 18:18:46> Program: Starting Squirrel Updater: --processStart Discord.exe
+3352> 2026-01-21 18:18:46> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+16988> 2026-01-21 18:19:01> Program: Starting Squirrel Updater: --processStart Discord.exe
+16988> 2026-01-21 18:19:01> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+8208> 2026-01-22 13:36:16> Program: Starting Squirrel Updater: --processStart Discord.exe
+8208> 2026-01-22 13:36:16> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9220\Discord.exe': 
+18076> 2026-01-23 16:38:08> Program: Starting Squirrel Updater: --processStart Discord.exe
+18076> 2026-01-23 16:38:08> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9221\Discord.exe': 
+15180> 2026-01-25 18:15:30> Program: Starting Squirrel Updater: --processStart Discord.exe
+15180> 2026-01-25 18:15:30> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9221\Discord.exe': 
+2676> 2026-01-25 18:51:07> Program: Starting Squirrel Updater: --processStart Discord.exe
+2676> 2026-01-25 18:51:07> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9221\Discord.exe': 
+3156> 2026-02-01 19:35:08> Program: Starting Squirrel Updater: --processStart Discord.exe
+3156> 2026-02-01 19:35:08> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9221\Discord.exe': 
+14484> 2026-02-04 17:23:21> Program: Starting Squirrel Updater: --processStart Discord.exe
+14484> 2026-02-04 17:23:21> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9222\Discord.exe': 
+5524> 2026-02-06 16:33:58> Program: Starting Squirrel Updater: --processStart Discord.exe
+5524> 2026-02-06 16:33:58> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9223\Discord.exe': 
+16208> 2026-02-07 16:13:52> Program: Starting Squirrel Updater: --processStart Discord.exe
+16208> 2026-02-07 16:13:52> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9223\Discord.exe': 
+15156> 2026-02-08 23:40:13> Program: Starting Squirrel Updater: --processStart Discord.exe
+15156> 2026-02-08 23:40:13> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9223\Discord.exe': 
+17188> 2026-02-11 16:39:35> Program: Starting Squirrel Updater: --processStart Discord.exe
+17188> 2026-02-11 16:39:35> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9223\Discord.exe': 
+17812> 2026-02-11 20:33:04> Program: Starting Squirrel Updater: --processStart Discord.exe
+17812> 2026-02-11 20:33:05> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+19192> 2026-02-15 20:22:47> Program: Starting Squirrel Updater: --processStart Discord.exe
+19192> 2026-02-15 20:22:47> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+16404> 2026-02-17 15:57:04> Program: Starting Squirrel Updater: --processStart Discord.exe
+16404> 2026-02-17 15:57:04> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+4008> 2026-02-17 17:58:44> Program: Starting Squirrel Updater: --processStart Discord.exe
+4008> 2026-02-17 17:58:44> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+19008> 2026-02-17 18:02:35> Program: Starting Squirrel Updater: --processStart Discord.exe
+19008> 2026-02-17 18:02:35> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+20504> 2026-02-17 18:24:40> Program: Starting Squirrel Updater: --processStart Discord.exe
+20504> 2026-02-17 18:24:40> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+17424> 2026-02-18 11:48:43> Program: Starting Squirrel Updater: --processStart Discord.exe
+17424> 2026-02-18 11:48:43> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+19320> 2026-02-18 16:09:40> Program: Starting Squirrel Updater: --processStart Discord.exe
+19320> 2026-02-18 16:09:40> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+18124> 2026-02-18 18:55:21> Program: Starting Squirrel Updater: --processStart Discord.exe
+18124> 2026-02-18 18:55:22> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+8300> 2026-02-18 19:10:21> Program: Starting Squirrel Updater: --processStart Discord.exe
+8300> 2026-02-18 19:10:21> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+9828> 2026-02-25 13:54:23> Program: Starting Squirrel Updater: --processStart Discord.exe
+9828> 2026-02-25 13:54:23> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9224\Discord.exe': 
+23312> 2026-02-25 15:49:57> Program: Starting Squirrel Updater: --processStart Discord.exe
+23312> 2026-02-25 15:49:57> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9225\Discord.exe': 
+20056> 2026-02-25 18:45:49> Program: Starting Squirrel Updater: --processStart Discord.exe
+20056> 2026-02-25 18:45:49> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9225\Discord.exe': 
+23080> 2026-02-25 22:10:23> Program: Starting Squirrel Updater: --processStart Discord.exe
+23080> 2026-02-25 22:10:23> Program: About to launch: 'C:\ProgramData\Baradat Laurence\Discord\app-1.0.9225\Discord.exe': 
