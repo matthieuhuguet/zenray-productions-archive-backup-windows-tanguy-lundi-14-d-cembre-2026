@@ -1,0 +1,12 @@
+[2026-02-25][13:55:05][DEBUG][discord_dispatch::application_manager:195] App started. version="1.10.5"
+[2026-02-25][13:55:05][DEBUG][discord_dispatch::application_manager:1029] Searching for applications. install_path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" }
+[2026-02-25][13:55:05][WARN][discord_dispatch::application_manager:1033] Failed to read install path. path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" } error=Os { code: 3, kind: NotFound, message: "Le chemin d’accès spécifié est introuvable." }
+[2026-02-25][13:55:05][DEBUG][discord_dispatch::application_manager:237] Resume requested.
+[2026-02-25][15:50:04][DEBUG][discord_dispatch::application_manager:195] App started. version="1.10.5"
+[2026-02-25][15:50:04][DEBUG][discord_dispatch::application_manager:1029] Searching for applications. install_path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" }
+[2026-02-25][15:50:04][WARN][discord_dispatch::application_manager:1033] Failed to read install path. path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" } error=Os { code: 3, kind: NotFound, message: "Le chemin d’accès spécifié est introuvable." }
+[2026-02-25][15:50:04][DEBUG][discord_dispatch::application_manager:237] Resume requested.
+[2026-02-25][18:45:58][DEBUG][discord_dispatch::application_manager:195] App started. version="1.10.5"
+[2026-02-25][18:45:58][DEBUG][discord_dispatch::application_manager:1029] Searching for applications. install_path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" }
+[2026-02-25][18:45:58][WARN][discord_dispatch::application_manager:1033] Failed to read install path. path=AbsolutePath { path_buf: "C:\\Users\\Baradat Laurence\\AppData\\Local\\DiscordGames" } error=Os { code: 3, kind: NotFound, message: "Le chemin d’accès spécifié est introuvable." }
+[2026-02-25][18:45:58][DEBUG][discord_dispatch::application_manager:237] Resume requested.

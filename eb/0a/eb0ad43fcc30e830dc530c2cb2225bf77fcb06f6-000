@@ -1,0 +1,15 @@
+{
+  "files": [
+    "discord_overlay2.node",
+    "start.html",
+    "package.json",
+    "host.js",
+    "index.js",
+    "overlay_module.js",
+    "standalone_host.js",
+    "Backoff.js",
+    "FeatureFlags.js",
+    "securityUtils.js",
+    "manifest.json"
+  ]
+}
